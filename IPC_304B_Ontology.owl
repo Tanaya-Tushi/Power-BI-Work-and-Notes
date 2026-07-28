@@ -1,0 +1,575 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#"
+     xml:base="http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
+    <owl:Ontology rdf:about="http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B">
+        <owl:versionIRI rdf:resource="http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B"/>
+        <rdfs:comment>When the death of a woman is caused by any burns or bodily injury or occurs otherwise than 
+under normal circumstances within seven years of her marriage and it is shown that soon before her death
+she was subjected to cruelty or harassment by her husband or any relative of her husband for, or in connection with,
+any demand for dowry, such death shall be called &quot;dowry death&quot;, and such husband or relative shall be deemed to have caused 
+her death.Whoever commits dowry death shall be punished with imprisonment for a term which shall not be less than seven years but 
+which may extend to imprisonment for life.</rdfs:comment>
+    </owl:Ontology>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#IsDueTo -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#IsDueTo">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#Death"/>
+        <rdfs:range>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#Cruelty"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#Harassment"/>
+                </owl:unionOf>
+            </owl:Class>
+        </rdfs:range>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#hasAcceptedBy -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#hasAcceptedBy">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#Dowry"/>
+        <rdfs:range>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#Husband"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#Relative_Husband"/>
+                </owl:unionOf>
+            </owl:Class>
+        </rdfs:range>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#hasAskedFor -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#hasAskedFor">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#Woman"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#Dowry"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#hasCausedTo -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#hasCausedTo">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#Death"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#Woman"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#hasChargedWith -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#hasChargedWith">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#Husband"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#Section"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#hasOccurredWithinYearsOfMarriage -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#hasOccurredWithinYearsOfMarriage">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#Death"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#Marriage"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#hasResultedTo -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#hasResultedTo">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#Section"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#Punishment"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#hasSubjectedTo -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#hasSubjectedTo">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#Woman"/>
+        <rdfs:range>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#Cruelty"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#Harassment"/>
+                </owl:unionOf>
+            </owl:Class>
+        </rdfs:range>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#isInRelationshipOf -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#isInRelationshipOf">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#Husband"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#Marriage"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Data properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#Marriage_Act -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#Marriage_Act">
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#Section_Number -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#Section_Number">
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#dowry_amount -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#dowry_amount">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#hasDurationWithin -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#hasDurationWithin">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#hasName -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#hasName">
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#marriage_proof -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#marriage_proof">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#Biological -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#Biological">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#Relative_Husband"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#Non-Biological"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#Bodily_Injury -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#Bodily_Injury">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#Cruelty"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#Burn_Injury"/>
+        <rdfs:comment>The word &quot;injury&quot; denotes any harm whatever illegally caused to any person, in body, mind, reputation or property.</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#Burn_Injury -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#Burn_Injury">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#Cruelty"/>
+        <rdfs:comment>Burn injury is defined as an area of tissue damage caused by the effects of heat.</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#Cruelty -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#Cruelty">
+        <rdfs:subClassOf>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#Mental_Harassment"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#hasResultedTo"/>
+                        <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#Physical_Harassment"/>
+                    </owl:Restriction>
+                </owl:unionOf>
+            </owl:Class>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#Death -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#Death">
+        <rdfs:subClassOf>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#Harassment"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#IsDueTo"/>
+                        <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#Cruelty"/>
+                    </owl:Restriction>
+                </owl:unionOf>
+            </owl:Class>
+        </rdfs:subClassOf>
+        <rdfs:comment>The word &quot;death&quot; denotes the death of a human being unless the contrary appears from the context.</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#Dowry -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#Dowry"/>
+    
+
+
+    <!-- http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#Fine -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#Fine">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#Punishment"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#Imprisonment"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#Harassment -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#Harassment">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#hasSubjectedTo"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#Cruelty"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#Husband -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#Husband">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#hasChargedWith"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#Section"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#Imprisonment -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#Imprisonment">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#Punishment"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#hasDurationWithin"/>
+                <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#Marriage -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#Marriage"/>
+    
+
+
+    <!-- http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#Mental_Harassment -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#Mental_Harassment">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#Harassment"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#hasResultedTo"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#Death"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#Physical_Harassment"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#Non-Biological -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#Non-Biological">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#Relative_Husband"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#Physical_Harassment -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#Physical_Harassment">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#Harassment"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#hasResultedTo"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#Death"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#Punishment -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#Punishment"/>
+    
+
+
+    <!-- http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#Relative_Husband -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#Relative_Husband">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#hasChargedWith"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#Section"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#Section -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#Section"/>
+    
+
+
+    <!-- http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#Woman -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#Woman">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#hasAskedFor"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#Dowry"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Individuals
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#Brother -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#Brother">
+        <rdf:type rdf:resource="http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#Biological"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#Cash -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#Cash">
+        <rdf:type rdf:resource="http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#Dowry"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#Father -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#Father">
+        <rdf:type rdf:resource="http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#Biological"/>
+        <hasName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Kanai Lal Jana</hasName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#Friends -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#Friends">
+        <rdf:type rdf:resource="http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#Non-Biological"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#Gold -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#Gold">
+        <rdf:type rdf:resource="http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#Dowry"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#Hindu_Marriage_Act -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#Hindu_Marriage_Act">
+        <rdf:type rdf:resource="http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#Marriage"/>
+        <Marriage_Act rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Hindu</Marriage_Act>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#IPC -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#IPC">
+        <rdf:type rdf:resource="http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#Section"/>
+        <Section_Number rdf:datatype="http://www.w3.org/2001/XMLSchema#string">304B</Section_Number>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#Kind_of -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#Kind_of">
+        <rdf:type rdf:resource="http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#Dowry"/>
+        <dowry_amount>furniture</dowry_amount>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#Marriage_Proof -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#Marriage_Proof">
+        <rdf:type rdf:resource="http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#Marriage"/>
+        <marriage_proof rdf:datatype="http://www.w3.org/2001/XMLSchema#string">photograph</marriage_proof>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#Meenakshi -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#Meenakshi">
+        <rdf:type rdf:resource="http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#Woman"/>
+        <hasAskedFor rdf:resource="http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#Cash"/>
+        <hasAskedFor rdf:resource="http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#Gold"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#Mother -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#Mother">
+        <rdf:type rdf:resource="http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#Biological"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#Others -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#Others">
+        <rdf:type rdf:resource="http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#Non-Biological"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#Sister -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#Sister">
+        <rdf:type rdf:resource="http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#Biological"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#Somnath -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#Somnath">
+        <rdf:type rdf:resource="http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#Husband"/>
+        <hasChargedWith rdf:resource="http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#IPC"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#duration_years -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#duration_years">
+        <rdf:type rdf:resource="http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#Marriage"/>
+        <hasDurationWithin rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Two Years</hasDurationWithin>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // General axioms
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#Cruelty"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#Death"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#Dowry"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#Harassment"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#Husband"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#Marriage"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#Punishment"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#Section"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/testaccount/ontologies/2021/3/IPC304B#Woman"/>
+        </owl:members>
+    </rdf:Description>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.9.2019-02-01T07:24:44Z) https://github.com/owlcs/owlapi -->
+
